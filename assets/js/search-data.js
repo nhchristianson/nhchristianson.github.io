@@ -166,8 +166,11 @@ ninja.data = [{
           section: "News",},{id: "news-two-new-preprints-just-posted-to-arxiv-one-on-near-optimal-bounds-for-non-clairvoyant-scheduling-with-predictions-and-one-on-peak-aware-one-way-trading",
           title: 'Two new preprints just posted to arXiv: one on near-optimal bounds for non-clairvoyant...',
           description: "",
-          section: "News",},{id: "news-new-preprint-giving-a-linear-lower-bound-for-convex-body-chasing-in-any-ell-p-norm",
-          title: 'New preprint giving a linear lower bound for convex body chasing in any...',
+          section: "News",},{id: "news-i-gave-a-talk-on-risk-aware-end-to-end-learning-for-energy-systems-at-the-informs-annual-meeting-in-the-session-physics-informed-learning-for-optimization-and-control-of-energy-systems-thanks-to-wenqi-cui-for-organizing-an-interesting-session",
+          title: 'I gave a talk on Risk-aware, end-to-end learning for energy systems at the...',
+          description: "",
+          section: "News",},{id: "news-new-preprint-giving-a-linear-lower-bound-for-convex-body-chasing-in-every-norm",
+          title: 'New preprint giving a linear lower bound for convex body chasing in every...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
@@ -214,7 +217,4 @@ ninja.data = [{
           description: "another project with an image 🎉",
           section: "Projects",handler: () => {
               window.location.href = "/projects/9_project/";
-            },},{id: "talks-informs-annual-meeting-in-the-session-physics-informed-learning-for-optimization-and-control-of-energy-systems-on-sunday-november-1-from-1-15-2-30pm",
-          title: 'INFORMS Annual Meeting (in the session “Physics-Informed Learning for Optimization and Control of...',
-          description: "",
-          section: "Talks",},];
+            },},];
